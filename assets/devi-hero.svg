@@ -1,0 +1,97 @@
+<svg width="1400" height="480" viewBox="0 0 1400 480" xmlns="http://www.w3.org/2000/svg" font-family="'Segoe UI', Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b0c18"/>
+      <stop offset="55%" stop-color="#12101f"/>
+      <stop offset="100%" stop-color="#180f26"/>
+    </linearGradient>
+    <linearGradient id="accentText" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#A78BFA"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+    <linearGradient id="panelBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#171426"/>
+      <stop offset="100%" stop-color="#12101d"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#8B5CF6" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+    <filter id="soft" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="18" result="blur"/>
+    </filter>
+  </defs>
+
+  <!-- outer card -->
+  <rect x="4" y="4" width="1392" height="472" rx="18" fill="url(#bg)" stroke="#2d2748" stroke-width="1.5"/>
+  <rect x="4" y="4" width="1392" height="472" rx="18" fill="url(#grid)"/>
+
+  <!-- glow accents -->
+  <circle cx="1180" cy="90" r="140" fill="#8B5CF6" opacity="0.14" filter="url(#soft)"/>
+  <circle cx="120" cy="420" r="120" fill="#38BDF8" opacity="0.10" filter="url(#soft)"/>
+
+  <!-- terminal title bar -->
+  <circle cx="46" cy="46" r="6" fill="#4b4767"/>
+  <circle cx="66" cy="46" r="6" fill="#4b4767"/>
+  <circle cx="86" cy="46" r="6" fill="#A78BFA"/>
+  <text x="112" y="51" fill="#7d7a99" font-size="14" font-family="'Fira Code', monospace" letter-spacing="1">DEVI@GITHUB:~/PROFILE</text>
+  <line x1="32" y1="72" x2="1368" y2="72" stroke="#2d2748" stroke-width="1"/>
+
+  <!-- tag pill -->
+  <rect x="46" y="98" width="392" height="34" rx="17" fill="#1c1830" stroke="#3d3760" stroke-width="1"/>
+  <circle cx="66" cy="115" r="5" fill="#38BDF8"/>
+  <text x="82" y="120" fill="#C4B5FD" font-size="13" font-weight="700" letter-spacing="1.5">FULL-STACK &#183; AI SOLUTIONS &#183; PROBLEM SOLVER</text>
+
+  <!-- name -->
+  <text x="44" y="212" fill="#F5F3FF" font-size="58" font-weight="800">Devi Pavithra R</text>
+
+  <!-- tagline -->
+  <text x="46" y="252" fill="#B9B6D6" font-size="21">I design, build, and ship scalable full-stack &amp; AI-powered products.</text>
+
+  <!-- stack line -->
+  <text x="46" y="292" fill="#8E8AB0" font-size="16" font-family="'Fira Code', monospace">React &#183; Laravel &#183; Python &#183; .NET &#183; Node.js &#183; Android</text>
+
+  <!-- location / status row -->
+  <polygon points="46,326 53,333 46,340 39,333" fill="#38BDF8"/>
+  <text x="64" y="338" fill="#CBD5E1" font-size="16">Tenkasi, Tamil Nadu, India</text>
+
+  <polygon points="270,326 277,333 270,340 263,333" fill="#A78BFA"/>
+  <text x="288" y="338" fill="#CBD5E1" font-size="16">Open to opportunities</text>
+
+  <!-- bottom info strip -->
+  <line x1="32" y1="392" x2="900" y2="392" stroke="#2d2748" stroke-width="1"/>
+  <text x="46" y="424" fill="#7d7a99" font-size="14" font-family="'Fira Code', monospace">devipavithra12603@gmail.com</text>
+  <text x="360" y="424" fill="#7d7a99" font-size="14" font-family="'Fira Code', monospace">+91 9487801101</text>
+  <text x="580" y="424" fill="#7d7a99" font-size="14" font-family="'Fira Code', monospace">github.com/DevipavithraR</text>
+
+  <!-- right panel: build path -->
+  <rect x="944" y="94" width="410" height="292" rx="16" fill="url(#panelBg)" stroke="#3d3760" stroke-width="1.5"/>
+  <text x="972" y="132" fill="#7d7a99" font-size="13" font-weight="700" letter-spacing="1.5">END-TO-END BUILD PATH</text>
+
+  <!-- connector line -->
+  <line x1="994" y1="158" x2="994" y2="352" stroke="#3d3760" stroke-width="2"/>
+
+  <!-- step 1 -->
+  <circle cx="994" cy="164" r="11" fill="#0f0c1c" stroke="#38BDF8" stroke-width="3"/>
+  <circle cx="994" cy="164" r="4" fill="#38BDF8"/>
+  <rect x="1022" y="146" width="308" height="40" rx="10" fill="#1c1830" stroke="#3d3760" stroke-width="1"/>
+  <text x="1038" y="171" fill="#F5F3FF" font-size="15" font-weight="700">01  INTERFACE</text>
+  <text x="1290" y="171" fill="#8E8AB0" font-size="13" text-anchor="end">React</text>
+
+  <!-- step 2 -->
+  <circle cx="994" cy="220" r="7" fill="#3d3760"/>
+  <rect x="1022" y="202" width="308" height="40" rx="10" fill="#1c1830" stroke="#3d3760" stroke-width="1"/>
+  <text x="1038" y="227" fill="#F5F3FF" font-size="15" font-weight="700">02  SERVICES</text>
+  <text x="1290" y="227" fill="#8E8AB0" font-size="13" text-anchor="end">Laravel / .NET</text>
+
+  <!-- step 3 -->
+  <circle cx="994" cy="276" r="7" fill="#3d3760"/>
+  <rect x="1022" y="258" width="308" height="40" rx="10" fill="#1c1830" stroke="#3d3760" stroke-width="1"/>
+  <text x="1038" y="283" fill="#F5F3FF" font-size="15" font-weight="700">03  DATA &amp; AI</text>
+  <text x="1290" y="283" fill="#8E8AB0" font-size="13" text-anchor="end">MySQL / ML</text>
+
+  <!-- step 4 -->
+  <circle cx="994" cy="332" r="7" fill="#3d3760"/>
+  <rect x="1022" y="314" width="308" height="40" rx="10" fill="#1c1830" stroke="#3d3760" stroke-width="1"/>
+  <text x="1038" y="339" fill="#F5F3FF" font-size="15" font-weight="700">04  DELIVERY</text>
+  <text x="1290" y="339" fill="#8E8AB0" font-size="13" text-anchor="end">Docker / CI-CD</text>
+</svg>
