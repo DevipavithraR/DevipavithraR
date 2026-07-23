@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&duration=3000&pause=1000&color=8B5CF6&center=true&vCenter=true&width=650&lines=Hi+%F0%9F%91%8B%2C+I'm+Devi+Pavithra+R;Full+Stack+Developer;AI+Enthusiast+%7C+Problem+Solver" alt="Typing SVG" />
+  <img src="./assets/devi-hero.svg" alt="Devi Pavithra R — Full Stack Developer, AI Solutions, Problem Solver" width="100%" />
 </div>
 
 <p align="center">
@@ -12,10 +12,6 @@
   <img src="https://komarev.com/ghpvc/?username=DevipavithraR&label=PROFILE+VISITS&color=8B5CF6&style=flat-square" alt="Profile visits" />
   <img src="https://img.shields.io/badge/BASED_IN-TENKASI%2C_INDIA-1e1b4b?style=flat-square" alt="Based in Tenkasi, India" />
   <img src="https://img.shields.io/badge/STATUS-OPEN_TO_OPPORTUNITIES-10b981?style=flat-square" alt="Open to opportunities" />
-</p>
-
-<p align="center">
-  📧 devipavithra12603@gmail.com &nbsp;|&nbsp; 📱 +91 9487801101 &nbsp;|&nbsp; 📍 Tenkasi, Tamil Nadu, India
 </p>
 
 ---
@@ -42,61 +38,92 @@ Passionate **Full Stack Developer** with experience designing, developing, and d
 
 ## 02 / Tech stack
 
-**Frontend**
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,angular" />
-</p>
-
-**Backend**
-<p>
-  <img src="https://skillicons.dev/icons?i=python,nodejs,dotnet" />
-</p>
-
-**Mobile Development**
-<p>
-  <img src="https://skillicons.dev/icons?i=kotlin,flutter" />
-</p>
-
-**Database**
-<p>
-  <img src="https://skillicons.dev/icons?i=mysql,postgresql" />
-</p>
-
-**Additional Technologies**
-<p>
-  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" />
-  <img src="https://img.shields.io/badge/Microservices-8B5CF6?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Micro%20Frontend-61DAFB?style=for-the-badge" />
-</p>
+<table width="100%">
+  <tr>
+    <td width="18%" valign="middle"><strong>Frontend</strong></td>
+    <td>
+      <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+      <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
+      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+      <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" />
+      <img src="https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white" />
+    </td>
+  </tr>
+  <tr>
+    <td valign="middle"><strong>Backend</strong></td>
+    <td>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+      <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
+      <img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" />
+      <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" />
+      <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" />
+    </td>
+  </tr>
+  <tr>
+    <td valign="middle"><strong>Mobile</strong></td>
+    <td>
+      <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" />
+      <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" />
+      <img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" />
+    </td>
+  </tr>
+  <tr>
+    <td valign="middle"><strong>Database</strong></td>
+    <td>
+      <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+      <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
+    </td>
+  </tr>
+  <tr>
+    <td valign="middle"><strong>Architecture</strong></td>
+    <td>
+      <img src="https://img.shields.io/badge/Microservices-8B5CF6?style=for-the-badge" />
+      <img src="https://img.shields.io/badge/Micro%20Frontend-38BDF8?style=for-the-badge" />
+    </td>
+  </tr>
+</table>
 
 ---
 
-## 03 / Tools I use
+## 03 / Tools & practices
 
-<p>
-  <img src="https://skillicons.dev/icons?i=git,docker,vscode,postman" />
-</p>
-
-<p>
-  <img src="https://img.shields.io/badge/Cursor-000000?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/GitHub%20Copilot-181717?style=for-the-badge&logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/Antigravity-AI-8B5CF6?style=for-the-badge" />
-</p>
-
-**Other Skills**
-
-<p>
-  <img src="https://img.shields.io/badge/RESTful%20API-009688?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Retrofit-3DDC84?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/MVC-FF9800?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/ORM-795548?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/OOP-673AB7?style=for-the-badge" />
-</p>
-<p>
-  <img src="https://img.shields.io/badge/Responsive%20Design-2196F3?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/CI%2FCD-E91E63?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Service--Based%20Architecture-4CAF50?style=for-the-badge" />
-</p>
+<table width="100%">
+  <tr>
+    <td width="18%" valign="middle"><strong>Dev Tools</strong></td>
+    <td>
+      <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+      <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
+      <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
+      <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" />
+    </td>
+  </tr>
+  <tr>
+    <td valign="middle"><strong>AI-Assisted</strong></td>
+    <td>
+      <img src="https://img.shields.io/badge/Cursor-000000?style=for-the-badge" />
+      <img src="https://img.shields.io/badge/GitHub%20Copilot-181717?style=for-the-badge&logo=github&logoColor=white" />
+      <img src="https://img.shields.io/badge/Antigravity-8B5CF6?style=for-the-badge" />
+    </td>
+  </tr>
+  <tr>
+    <td valign="middle"><strong>API &amp; Patterns</strong></td>
+    <td>
+      <img src="https://img.shields.io/badge/RESTful%20API-009688?style=for-the-badge" />
+      <img src="https://img.shields.io/badge/Retrofit-3DDC84?style=for-the-badge" />
+      <img src="https://img.shields.io/badge/MVC-FF9800?style=for-the-badge" />
+      <img src="https://img.shields.io/badge/ORM-795548?style=for-the-badge" />
+      <img src="https://img.shields.io/badge/OOP-673AB7?style=for-the-badge" />
+    </td>
+  </tr>
+  <tr>
+    <td valign="middle"><strong>Delivery</strong></td>
+    <td>
+      <img src="https://img.shields.io/badge/Responsive%20Design-2196F3?style=for-the-badge" />
+      <img src="https://img.shields.io/badge/CI%2FCD-E91E63?style=for-the-badge" />
+      <img src="https://img.shields.io/badge/Service--Based%20Architecture-4CAF50?style=for-the-badge" />
+    </td>
+  </tr>
+</table>
 
 ---
 
