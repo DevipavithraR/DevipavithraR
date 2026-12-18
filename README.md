@@ -20,9 +20,9 @@
 
 ## 01 / The short version
 
-**Full Stack Developer** with **1.5 years** of experience building and deploying enterprise web, mobile and AI-integrated applications — from first commit to production. Proficient in **React, Kotlin (Quarkus), Node.js, Python, .NET and Angular**, with Android development in **Kotlin and Flutter**.
+**Full Stack Developer** with **2+ years** of experience (including internship) designing, developing and deploying scalable web, mobile and AI-integrated applications — from first commit to production. Proficient in **React, Angular, Node.js, NestJS, Python, Kotlin (Quarkus) and .NET**, with Android development in **Kotlin, Jetpack Compose and Flutter**.
 
-I work across **microservices & micro-frontend architecture**, **PostgreSQL / MySQL** design, **Apache Kafka** event-driven systems, **LLM-based multi-agent applications** (Google ADK, FastAPI, LiteLLM), **computer vision** (YOLO), and **Docker / Kubernetes** CI/CD — using AI coding agents with structured prompting and manual code review.
+I work across **microservices & micro-frontend architecture**, **PostgreSQL / MySQL** design, **Apache Kafka** event-driven systems, **LLM-based multi-agent applications** (Google ADK, FastAPI, LiteLLM), **computer vision** (YOLO), payment integrations, and **Docker / Kubernetes** CI/CD — using AI coding agents (Claude Code, Cursor, Codex, Windsurf, Antigravity) with structured prompting and manual code review. Known for clean architecture and independently owning complex systems across diverse domains.
 
 <div align="center">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=2500&pause=900&color=22D3EE&center=true&vCenter=true&width=720&lines=%F0%9F%92%BB+Full+Stack+Web+Development;%F0%9F%A4%96+GenAI+%26+Multi-Agent+Systems+(Google+ADK%2C+MCP%2C+RAG);%F0%9F%8F%97%EF%B8%8F+Microservices+%26+Micro+Frontend+Architecture;%F0%9F%93%A8+Event-Driven+Systems+with+Apache+Kafka;%F0%9F%93%B1+Android+(Kotlin%2C+Jetpack+Compose)+%26+Flutter;%F0%9F%91%81%EF%B8%8F+Computer+Vision+with+YOLO+%26+OpenVINO;%E2%98%B8%EF%B8%8F+Docker%2C+Kubernetes+%26+ArgoCD+Delivery" alt="Focus areas" />
@@ -32,9 +32,9 @@ I work across **microservices & micro-frontend architecture**, **PostgreSQL / My
 
 <table>
   <tr>
-    <td align="center" width="25%"><h3>1.5 yrs</h3><sub>professional experience</sub></td>
-    <td align="center" width="25%"><h3>10+</h3><sub>projects delivered, design → deployment</sub></td>
-    <td align="center" width="25%"><h3>14 + 12</h3><sub>microservices + micro-frontends in one HMS</sub></td>
+    <td align="center" width="25%"><h3>2+ yrs</h3><sub>professional experience, incl. internship</sub></td>
+    <td align="center" width="25%"><h3>14+</h3><sub>projects delivered, scratch → deployment</sub></td>
+    <td align="center" width="25%"><h3>9</h3><sub>patient-service modules in one hospital tool</sub></td>
     <td align="center" width="25%"><h3>87%</h3><sub>postgraduate score — M.Sc. Computer Science</sub></td>
   </tr>
 </table>
@@ -57,6 +57,8 @@ I work across **microservices & micro-frontend architecture**, **PostgreSQL / My
       <img src="https://img.shields.io/badge/Vite_Module_Federation-646CFF?style=for-the-badge&logo=vite&logoColor=white" />
       <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" />
       <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" />
+      <img src="https://img.shields.io/badge/Svelte-FF3E00?style=for-the-badge&logo=svelte&logoColor=white" />
+      <img src="https://img.shields.io/badge/WebGL-990000?style=for-the-badge&logo=webgl&logoColor=white" />
     </td>
   </tr>
   <tr>
@@ -69,10 +71,12 @@ I work across **microservices & micro-frontend architecture**, **PostgreSQL / My
       <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
       <img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white" />
       <img src="https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white" />
+      <img src="https://img.shields.io/badge/Fastify-000000?style=for-the-badge&logo=fastify&logoColor=white" />
       <img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" />
       <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" />
       <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" />
       <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
+      <img src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white" />
     </td>
   </tr>
   <tr>
@@ -87,6 +91,10 @@ I work across **microservices & micro-frontend architecture**, **PostgreSQL / My
       <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" />
       <img src="https://img.shields.io/badge/OpenVINO-0071C5?style=for-the-badge&logo=intel&logoColor=white" />
       <img src="https://img.shields.io/badge/DeepFace-0891B2?style=for-the-badge" />
+      <img src="https://img.shields.io/badge/ByteTrack___ArcFace-0E7490?style=for-the-badge" />
+      <img src="https://img.shields.io/badge/Groq___Gemini-F55036?style=for-the-badge" />
+      <img src="https://img.shields.io/badge/Faster--Whisper-10B981?style=for-the-badge" />
+      <img src="https://img.shields.io/badge/Tesseract_OCR-334155?style=for-the-badge" />
     </td>
   </tr>
   <tr>
@@ -105,6 +113,7 @@ I work across **microservices & micro-frontend architecture**, **PostgreSQL / My
       <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
       <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
       <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
+      <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" />
     </td>
   </tr>
   <tr>
@@ -139,6 +148,7 @@ I work across **microservices & micro-frontend architecture**, **PostgreSQL / My
       <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" />
       <img src="https://img.shields.io/badge/ArgoCD-EF7B4D?style=for-the-badge&logo=argo&logoColor=white" />
       <img src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white" />
+      <img src="https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" />
       <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
       <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" />
     </td>
@@ -162,6 +172,7 @@ I work across **microservices & micro-frontend architecture**, **PostgreSQL / My
       <img src="https://img.shields.io/badge/RBAC-6366F1?style=for-the-badge" />
       <img src="https://img.shields.io/badge/Retrofit-3DDC84?style=for-the-badge" />
       <img src="https://img.shields.io/badge/Razorpay-0C2451?style=for-the-badge&logo=razorpay&logoColor=white" />
+      <img src="https://img.shields.io/badge/Stripe-635BFF?style=for-the-badge&logo=stripe&logoColor=white" />
     </td>
   </tr>
   <tr>
@@ -185,19 +196,26 @@ I work across **microservices & micro-frontend architecture**, **PostgreSQL / My
 
 **Full Stack Developer · Arffy Technologies, Idaikal** `Jun 2025 — Present`
 
-- **HRMS (Recruitment Module)** — Built the Recruitment microservice (Quarkus, Kotlin, PostgreSQL) and React Micro-Frontend, including an AI exam generator with Groq → Gemini fallback, schema-enforced JSON prompts and SHA-256 deduplication. Added a token-gated anti-cheat test runner, expiry schedulers, composite indexes and Google Meet / Teams interview scheduling.
-- **HMS (Hospital Management System)** — Built **14 Quarkus microservices** with database-per-service PostgreSQL and Kafka event choreography, plus **12 React Micro-Frontends** on Vite Module Federation in four languages. Added API-gateway IDOR protection, row-locked slot generation against double-booking, and a CLI for Kubernetes deployments.
-- **Adept (Healthcare AI Platform)** — Voice & text assistant using Google ADK, FastAPI and LiteLLM across Gemini and open-source LLMs, with Google Cloud Speech and Faster-Whisper pipelines. Refactored **~18,000 lines** of legacy code into modular agent packages.
-- **AI-RJ (Autonomous AI Radio)** — 24×7 broadcast system with Google ADK multi-agent workflows, MCP tool servers, TF-IDF RAG and hallucination guardrails; EBU R128 loudness normalization and a 10-minute lookahead playout buffer on Liquidsoap / Icecast.
-- **Attendify (AI Attendance)** — Edge pipeline with YOLOv12, ByteTrack, ArcFace and OpenVINO head-pose filtering, a self-retraining model loop, Node.js/MySQL REST API (JWT, RBAC), React dashboard, and GitLab CI/CD with ArgoCD on Kubernetes.
-- **Mobile** — Native Android app for the Wellness marketplace (Kotlin, Jetpack Compose, **40+ screens**, Razorpay, Welsa AI assistant) and the Yellow Helmets Flutter app (**63 screens**, 4 roles, Razorpay subscriptions, FCM).
-- Also shipped TeztGo (Angular, Node.js, MongoDB), Truck Logistics ETL + MQTT, JIFFY Dashboard (.NET, AngularJS), AI Caller Platform and an AI salon booking agent.
+- Independently developed scalable web and mobile applications from scratch through deployment using React.js, Angular JS, Python, .NET and Node.js.
+- Owned end-to-end architecture across **microservices and micro-frontend** systems, ensuring modular and scalable application design.
+- Built and shipped Android applications from the ground up using **Kotlin and Flutter**, integrating REST APIs via Retrofit.
+- Designed, optimized and deployed **MySQL and PostgreSQL** databases, implementing complete CI/CD pipelines and Docker-based deployments.
+- Collaborated across UI/UX, QA and DevOps while independently owning full product delivery from concept to release.
 
-**PHP Full Stack Developer Intern · KiteCareer, Surandai** `Jan 2025 — Jun 2025`
+**Project highlights**
 
-- Built and maintained the **Metropolis Hospital Ticketing Tool** supporting **9 patient-service modules** (PHP, MySQL, VPN-based deployment).
-- Built responsive interfaces with HTML, CSS and JavaScript, integrated RESTful APIs, and optimized MySQL queries to meet SLAs.
-- Built an Employee Management System & CGPA Calculator (Laravel, React, PHP, MySQL).
+- **HMS** — database-per-service PostgreSQL, Kafka event choreography, 12 React micro-frontends on Module Federation, API-gateway IDOR protection and row-locked slot generation against double-booking.
+- **HRMS Recruitment** — Quarkus/Kotlin microservice and React micro-frontend with an AI exam generator (Groq → Gemini fallback, schema-enforced JSON, SHA-256 dedup), token-gated anti-cheat runner and Google Meet / Teams interview scheduling.
+- **Adept** — Google ADK + FastAPI + LiteLLM voice and text assistant; refactored ~18,000 lines of legacy code into modular agent packages.
+- **AI-RJ** — multi-agent 24×7 broadcast with MCP tool servers, TF-IDF RAG, hallucination guardrails and a 10-minute lookahead playout buffer on Liquidsoap / Icecast.
+- **Attendify** — edge pipeline with YOLOv12, ByteTrack, ArcFace and OpenVINO head-pose filtering plus a self-retraining loop; GitLab CI/CD with ArgoCD on Kubernetes.
+- **Mobile** — native Android app for Wellness (Kotlin, Jetpack Compose, 40+ screens, Razorpay) and the Yellow Helmets Flutter app (63 screens, 4 roles, Razorpay subscriptions, FCM).
+
+**PHP Full Stack Developer Intern · KiteCareer, Surandai** `Nov 2024 — May 2025`
+
+- Independently developed responsive interfaces from scratch using HTML, CSS and JavaScript, integrating RESTful APIs for complete frontend-backend communication.
+- Built and maintained the **Metropolis Hospital Ticketing Tool** end-to-end, supporting **9 patient-service modules** using PHP, MySQL and VPN-based deployment.
+- Optimized MySQL queries and ensured SLA compliance through secure VPN, PuTTY and WinSCP-based access.
 
 ---
 
@@ -205,27 +223,32 @@ I work across **microservices & micro-frontend architecture**, **PostgreSQL / My
 
 | Project | Tech Stack | Highlights |
 |---|---|---|
-| 🏥 **HMS — Hospital Management System** | Quarkus (Kotlin), React MFE, PostgreSQL, Kafka, K8s | 14 microservices · 12 micro-frontends · IDOR protection · double-booking prevention |
-| 🧑‍💼 **HRMS — Recruitment Module** | Quarkus (Kotlin), React, PostgreSQL, Groq, Gemini | AI exam generator · anti-cheat test runner · interview scheduling |
-| 🩺 **Adept — Healthcare AI Platform** | Google ADK, FastAPI, LiteLLM, Faster-Whisper, MongoDB | Voice & text AI assistant · multi-LLM · 18k-line refactor into agent packages |
-| 📻 **AI-RJ — Autonomous AI Radio** | Google ADK, MCP, RAG, FFmpeg, Liquidsoap, Icecast | 24×7 multi-agent broadcast · hallucination guardrails · K8s health probes |
-| 🎯 **Attendify — AI Attendance & Workforce Tracking** | YOLOv12, ByteTrack, ArcFace, OpenVINO, React, Node.js | Edge CV pipeline · self-retraining loop · ArgoCD on Kubernetes |
-| 🛒 **Wellness — Health & E-Commerce Platform** | Kotlin, Jetpack Compose, Node.js, React, MySQL | Multi-vendor marketplace · 40+ Android screens · Razorpay payouts · AI assistant |
-| 💼 **Yellow Helmets (formerly Workaroo)** | Flutter, NestJS, React, MongoDB | 63-screen mobile app · 4 roles · subscriptions · push notifications |
-| 🎓 **TeztGo — Educational Learning Platform** | Angular, TypeScript, Node.js, MongoDB | Subscription courses · plan-based course mapping · Google Play releases |
-| 🚚 **Truck Logistics Automation** | Python, MySQL, MQTT, React | MS Access → MySQL ETL · incremental sync · plant HMI telemetry · fleet tracking |
-| 🤖 **AI Chatbot & Salon Appointment Agent** | React, Python, WebSockets, LLMs | Real-time agentic booking · double-booking prevention · alternate slots |
+| 👕 **[Menswear](https://menswear-seven.vercel.app/)** — 3D Custom-Print E-Commerce | React, Vite, WebGL, Fastify, Prisma, PostgreSQL | Raw-WebGL 360° garment preview · concurrency-safe checkout · 8,000+ design asset pipeline (SHA-256, DCT hashing, Union-Find) · RBAC, CSRF, audit logging |
+| 🛒 **Wellness** — Multi-Vendor E-Commerce & Community | Node.js, React MFE, Kotlin, Jetpack Compose, MySQL, Kubernetes | 57K+ LOC Laravel monolith → 12 microservices · 370+ endpoints · 8 micro-frontends · Razorpay, wallets, Shiprocket |
+| 🎯 **Attendify** — AI Face Recognition & Attendance | Python, YOLO, ByteTrack, ArcFace, OpenVINO, Node.js, React | Contactless login/logout/break tracking · per-person state machines · JWT/RBAC API · live dashboard |
+| 🧑‍💼 **HRMS** — Enterprise HR & Payroll | Kotlin, Quarkus, React MFE, PostgreSQL, Kafka, Kubernetes | 24 microservices · 19 micro-frontends · payroll rule specs · Kafka/WebSocket workflows |
+| 🏥 **HMS** — Multi-Tenant Hospital Management & EHR | Kotlin, Quarkus, React MFE, Jetpack Compose, Kafka, Google ADK | ~18 microservices · 12 micro-frontends · slot-reservation concurrency · multilingual voice assistant (EN/TA/HI/AR) |
+| 🩺 **Adept** — Healthcare AI Assistant | Google ADK, FastAPI, LiteLLM, Faster-Whisper, MongoDB | Voice & text assistant · multi-LLM · ~18K-line refactor into agent packages |
+| 🏨 **HR SaaS** — Hotel & Restaurant ERP (Android) | Kotlin, Jetpack Compose, Retrofit, StateFlow | 41K+ lines / 124 files · 4 apps from one codebase via Gradle flavors · Bluetooth ESC/POS printing · offline POS queue |
+| 🎓 **Teztgo** — Medical Exam & Learning Platform | Flutter, Angular 17, NestJS, Prisma, MySQL, Tesseract OCR | 168-model legacy schema · timed mock exams · bulk Excel/PDF/OCR ingestion · OTP registration |
+| 📻 **AI-RJ** — Autonomous AI Radio | Python, FastAPI, LLM, RAG, TTS, Liquidsoap, Icecast | 24×7 broadcast · multi-engine TTS failover · human-to-AI RJ takeover · fact grounding |
+| 💼 **Yellow Helmets** — Location-Based Job Marketplace | NestJS, MongoDB, Socket.IO, Stripe, Razorpay, Twilio | 40-module backend · Haversine search · webhook-driven subscriptions · GitLab CI + Kubernetes |
 | ☎️ **AI Caller Platform** | React, Svelte, Python | Virtual phone numbers · OTP auth · Admin, Super Admin & User roles |
-| 🌍 **JIFFY Dashboard — Cultural Exchange** | .NET (C#), AngularJS, React | Onboarding, contracts & approvals · configurable workflows · interactive flipbook |
-| 📚 **E-Book DOCX to XML Conversion Tool** | Python, Streamlit, Google Vision API | DOCX → JATS XML · equation extraction from images |
-| 🏥 **Metropolis Hospital Ticketing Tool** | PHP, MySQL | 9 patient-service modules · support tickets & SLA tracking |
+| 🤖 **AI Chatbot & Salon Appointment Agent** | React, Python, WebSockets, LLMs | Real-time agentic booking · double-booking prevention · alternate slots |
+| 🚚 **Truck Logistics Automation** | React, Node.js, MySQL | Dubai-based cement company · datasets migrated to MySQL · order & fleet tracking |
+| 📚 **E-Book DOCX → XML Tool** | Python, Streamlit, Google Vision API | JATS-compliant XML · equation extraction from images |
+| 🌍 **Jiffy** — Cultural Exchange & Onboarding | Angular, .NET (C#), SQL Server, Azure | Teacher/staff/partner onboarding workflows · interactive flipbook |
+| 🏥 **Metropolis Hospital Ticketing Tool** | PHP, MySQL, VPN deployment | 9 patient-service modules · support tickets & SLA tracking |
+| 👥 **Employee Management System** | PHP, Laravel, React, MySQL | MVC architecture · attendance tracking · role-based access |
+| 🧮 **CGPA Calculator** | Core PHP, HTML, CSS, JS, MySQL | Dynamic subject inputs · real-time results |
 
 ---
 
 ## 06 / Achievements
 
-- 🏆 **Best Performer Award** — Arffy Technologies (2026), for outstanding contribution within the first year.
-- 🚀 Delivered **10+ full-stack and AI-driven projects** from design to deployment across web, mobile and automation domains in one year.
+- 🏆 **Best Performer Award** — Arffy Technologies (2026), recognized for outstanding contribution within the first year.
+- 🚀 **14+ projects shipped** — full-stack and AI-driven projects delivered from scratch to deployment across web, mobile and automation.
+- 🎯 **YOLOv12 attendance system** — designed a YOLOv12-based attendance system with automated defaulter analysis for real-time employee tracking.
 
 ---
 
@@ -239,12 +262,12 @@ I work across **microservices & micro-frontend architecture**, **PostgreSQL / My
 ## 08 / What I bring to a team
 
 ```yaml
-architecture:    "Microservices, micro-frontends and event-driven systems — owned concept to release."
+architecture:    "Clean architecture, microservices, micro-frontends and event-driven systems — owned concept to release."
 problem_solving: "Strong analytical thinking, applied to real, scalable solutions."
 adaptability:    "Quick learner, comfortable picking up new stacks and tools fast."
 mindset:         "Language-agnostic — I choose the right tool for the job."
 ai_workflow:     "GenAI-assisted SDLC with prompt-driven, manually verified development."
-collaboration:   "Communicate clearly and work well across UI/UX, QA, and DevOps."
+collaboration:   "Team collaboration & Agile delivery across UI/UX, QA, and DevOps."
 ```
 
 ---
